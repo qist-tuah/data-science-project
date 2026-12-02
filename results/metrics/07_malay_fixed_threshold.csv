@@ -1,0 +1,13 @@
+model,condition,real voices flagged as fake %,fakes caught %,balanced accuracy %
+"CNN, clean-trained (nb 04)",Clean (no phone channel),93.63636363636364,87.99465240641712,47.17914438502674
+"CNN, clean-trained (nb 04)",Narrowband 8 kHz (no codec),96.36363636363636,99.97326203208556,51.8048128342246
+"CNN, clean-trained (nb 04)",G.711 µ-law (landline/VoIP),98.63636363636363,99.97326203208556,50.668449197860966
+"CNN, clean-trained (nb 04)",GSM-FR 13 kbps (2G mobile),98.95721925133691,100.0,50.52139037433155
+"CNN, clean-trained (nb 04)",AMR-NB 12.2 kbps (mobile),98.3957219251337,100.0,50.80213903743316
+"CNN, clean-trained (nb 04)",AMR-NB + noise (SNR 10 dB),100.0,100.0,50.0
+"CNN, telephony-augmented (nb 06)",Clean (no phone channel),11.069518716577543,32.13903743315508,60.53475935828877
+"CNN, telephony-augmented (nb 06)",Narrowband 8 kHz (no codec),15.88235294117647,10.962566844919785,47.54010695187166
+"CNN, telephony-augmented (nb 06)",G.711 µ-law (landline/VoIP),14.679144385026744,9.251336898395722,47.28609625668449
+"CNN, telephony-augmented (nb 06)",GSM-FR 13 kbps (2G mobile),17.192513368983953,13.502673796791445,48.155080213903744
+"CNN, telephony-augmented (nb 06)",AMR-NB 12.2 kbps (mobile),22.406417112299472,27.727272727272727,52.660427807486634
+"CNN, telephony-augmented (nb 06)",AMR-NB + noise (SNR 10 dB),20.29411764705882,21.016042780748663,50.360962566844925

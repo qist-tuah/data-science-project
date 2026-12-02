@@ -1,0 +1,7 @@
+split,cue used alone,EER %,verdict
+dev,speech length after trimming,43.311445013544045,weak cue
+dev,repeat-padded or not,42.16976991177361,weak cue
+eval,speech length after trimming,40.37327447566427,weak cue
+eval,repeat-padded or not,39.54617741314389,weak cue
+dev,CNN clean-trained (for comparison),2.4102393710651446,—
+eval,CNN clean-trained (for comparison),20.546336058807952,—

@@ -1,0 +1,19 @@
+model,condition,EER %,change vs clean
+CNN (log-mel),Clean (no phone channel),20.974999999999998,0.0
+CNN (log-mel),Narrowband 8 kHz (no codec),27.500000000000004,6.525000000000006
+CNN (log-mel),G.711 µ-law (landline/VoIP),27.696153846153848,6.72115384615385
+CNN (log-mel),GSM-FR 13 kbps (2G mobile),36.17692307692308,15.201923076923084
+CNN (log-mel),AMR-NB 12.2 kbps (mobile),31.151923076923076,10.176923076923078
+CNN (log-mel),AMR-NB + noise (SNR 10 dB),47.39230769230769,26.41730769230769
+Gradient Boosting + LFCC,Clean (no phone channel),28.58846153846154,0.0
+Gradient Boosting + LFCC,Narrowband 8 kHz (no codec),44.088461538461544,15.500000000000004
+Gradient Boosting + LFCC,G.711 µ-law (landline/VoIP),44.588461538461544,16.000000000000004
+Gradient Boosting + LFCC,GSM-FR 13 kbps (2G mobile),47.46153846153846,18.87307692307692
+Gradient Boosting + LFCC,AMR-NB 12.2 kbps (mobile),47.5,18.91153846153846
+Gradient Boosting + LFCC,AMR-NB + noise (SNR 10 dB),47.823076923076925,19.234615384615385
+Gradient Boosting + MFCC+LFCC,Clean (no phone channel),26.04423076923077,0.0
+Gradient Boosting + MFCC+LFCC,Narrowband 8 kHz (no codec),39.348076923076924,13.303846153846155
+Gradient Boosting + MFCC+LFCC,G.711 µ-law (landline/VoIP),40.15192307692308,14.107692307692314
+Gradient Boosting + MFCC+LFCC,GSM-FR 13 kbps (2G mobile),40.348076923076924,14.303846153846155
+Gradient Boosting + MFCC+LFCC,AMR-NB 12.2 kbps (mobile),42.50000000000001,16.45576923076924
+Gradient Boosting + MFCC+LFCC,AMR-NB + noise (SNR 10 dB),47.69615384615384,21.651923076923072

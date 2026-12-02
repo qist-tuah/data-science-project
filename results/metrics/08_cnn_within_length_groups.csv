@@ -1,0 +1,4 @@
+clips,real,fake,CNN clean-trained (nb 04) EER %,CNN telephony-augmented (nb 06) EER %
+all eval clips,7355,63882,20.546336058807952,22.148423788072375
+repeat-padded clips only,6801,45714,20.275153324251725,21.39171067216612
+cropped clips only (≥ 3 s of speech),554,18168,20.392303204587108,24.776554007760698

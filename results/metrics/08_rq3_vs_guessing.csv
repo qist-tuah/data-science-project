@@ -1,0 +1,5 @@
+model,real voices,better than guessing,not different from guessing,worse than guessing
+CNN clean-trained (nb 04),all real voices,4,0,2
+CNN clean-trained (nb 04),real female only,5,0,1
+CNN telephony-augmented (nb 06),all real voices,3,2,1
+CNN telephony-augmented (nb 06),real female only,6,0,0

@@ -1,0 +1,25 @@
+model,threshold,condition,real voices flagged as fake %,fakes caught %,balanced accuracy %
+CNN clean-trained (nb 04),English dev threshold,Clean (no phone channel),94.3496801705757,87.89978678038379,46.77505330490405
+CNN clean-trained (nb 04),English dev threshold,Narrowband 8 kHz (no codec),96.74840085287848,100.0,51.62579957356077
+CNN clean-trained (nb 04),English dev threshold,G.711 µ-law (landline/VoIP),98.50746268656717,100.0,50.74626865671642
+CNN clean-trained (nb 04),English dev threshold,GSM-FR 13 kbps (2G mobile),98.77398720682304,100.0,50.61300639658849
+CNN clean-trained (nb 04),English dev threshold,AMR-NB 12.2 kbps (mobile),98.50746268656717,100.0,50.74626865671642
+CNN clean-trained (nb 04),English dev threshold,AMR-NB + noise (SNR 10 dB),100.0,100.0,50.0
+CNN clean-trained (nb 04),Malay-calibrated threshold,Clean (no phone channel),70.84221748400853,6.343283582089552,17.750533049040513
+CNN clean-trained (nb 04),Malay-calibrated threshold,Narrowband 8 kHz (no codec),28.624733475479747,8.955223880597014,40.16524520255864
+CNN clean-trained (nb 04),Malay-calibrated threshold,G.711 µ-law (landline/VoIP),36.513859275053306,30.703624733475483,47.094882729211086
+CNN clean-trained (nb 04),Malay-calibrated threshold,GSM-FR 13 kbps (2G mobile),56.876332622601275,87.42004264392324,65.27185501066099
+CNN clean-trained (nb 04),Malay-calibrated threshold,AMR-NB 12.2 kbps (mobile),37.420042643923246,43.60341151385928,53.09168443496801
+CNN clean-trained (nb 04),Malay-calibrated threshold,AMR-NB + noise (SNR 10 dB),98.29424307036247,100.0,50.852878464818765
+CNN telephony-augmented (nb 06),English dev threshold,Clean (no phone channel),11.247334754797444,31.183368869936036,59.96801705756929
+CNN telephony-augmented (nb 06),English dev threshold,Narrowband 8 kHz (no codec),15.991471215351815,11.353944562899787,47.68123667377399
+CNN telephony-augmented (nb 06),English dev threshold,G.711 µ-law (landline/VoIP),14.87206823027718,9.115138592750533,47.12153518123667
+CNN telephony-augmented (nb 06),English dev threshold,GSM-FR 13 kbps (2G mobile),17.27078891257996,13.965884861407249,48.347547974413644
+CNN telephony-augmented (nb 06),English dev threshold,AMR-NB 12.2 kbps (mobile),22.76119402985075,28.891257995735607,53.065031982942436
+CNN telephony-augmented (nb 06),English dev threshold,AMR-NB + noise (SNR 10 dB),20.362473347547972,21.162046908315567,50.39978678038379
+CNN telephony-augmented (nb 06),Malay-calibrated threshold,Clean (no phone channel),36.407249466950965,59.434968017057564,61.513859275053306
+CNN telephony-augmented (nb 06),Malay-calibrated threshold,Narrowband 8 kHz (no codec),43.81663113006397,40.511727078891255,48.347547974413644
+CNN telephony-augmented (nb 06),Malay-calibrated threshold,G.711 µ-law (landline/VoIP),40.88486140724946,35.98081023454158,47.54797441364605
+CNN telephony-augmented (nb 06),Malay-calibrated threshold,GSM-FR 13 kbps (2G mobile),58.10234541577826,54.957356076759055,48.427505330490405
+CNN telephony-augmented (nb 06),Malay-calibrated threshold,AMR-NB 12.2 kbps (mobile),55.970149253731336,63.37953091684435,53.7046908315565
+CNN telephony-augmented (nb 06),Malay-calibrated threshold,AMR-NB + noise (SNR 10 dB),59.70149253731343,68.65671641791045,54.47761194029851

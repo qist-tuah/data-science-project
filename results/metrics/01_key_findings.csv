@@ -1,0 +1,9 @@
+aspect,finding,implication
+Dataset size,"121,461 labelled clips (train: 25,380 · dev: 24,844 · eval: 71,237)",Large enough for deep models; eval split is the biggest.
+Class balance,≈ 1 : 8.7 (bonafide : spoof); 89.7% spoof,Use EER + balanced metrics; apply class weights.
+Attack systems,"train: A01, A02, A03, A04, A05, A06 · dev: A01, A02, A03, A04, A05, A06 · eval: A07–A19",Eval contains mostly unseen attacks → tests generalisation.
+Speakers,train: 20 · dev: 20 · eval: 67; no overlap,No speaker leakage between splits.
+Audio format,"16,000 Hz · 1 channel(s) · PCM_16 (all scanned clips)",Already 16 kHz mono; no resampling needed for ASVspoof.
+Duration,median 3.19 s; 41.8% of train clips < 3 s,Confirm CLIP_SECONDS = 3 in notebook 02.
+Spectrum,mean |diff| 0.46 dB inside vs 0.84 dB above the telephone band,Higher above 3.4 kHz → cues lost over phone (RQ2).
+Silence,median leading silence: bonafide 0.93 s vs spoof 0.38 s,Shortcut present → trim silence in preprocessing.

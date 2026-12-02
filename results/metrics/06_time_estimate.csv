@@ -1,0 +1,6 @@
+item,estimate
+Notebook 04 (clean CNN),"15 epochs, 23.3 min per epoch on average"
+Extra per epoch here,≈ 6.6 min (scoring the dev phone copies)
+Expected run (~15 epochs),≈ 7.5 h
+Worst case (15 epochs),≈ 7.5 h
+Recommendation,OK to run here overnight; training resumes automatically if interrupted. A Colab GPU would be faster (TRAIN_ON_COLAB = True + notebook 06b).

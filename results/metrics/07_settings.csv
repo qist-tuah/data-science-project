@@ -1,0 +1,8 @@
+part,setting,value
+Real speech,Dataset,"Google FLEURS, ms_my (Malay), splits: train, dev, test; licence CC-BY 4.0"
+Fake speech,Generator,"Meta MMS-TTS (facebook/mms-tts-zlm); one fake per real recording, same sentence; licence CC-BY-NC 4.0"
+Both,Preprocessing,same as notebook 02: 16 kHz mono → trim silence → peak-normalise → first 3 s
+Both,Phone-call conditions,"Narrowband 8 kHz (no codec), G.711 µ-law (landline/VoIP), GSM-FR 13 kbps (2G mobile), AMR-NB 12.2 kbps (mobile), AMR-NB + noise (SNR 10 dB) [v2: trim silence -> noise -> phone channel]"
+Models,Detectors,"CNN, clean-trained (nb 04) (best epoch 14) · CNN, telephony-augmented (nb 06) (best epoch 15)"
+Models,Decision thresholds,each model's own English dev threshold (not tuned on Malay): CNN clean-trained -0.371 · CNN telephony-augmented 0.604
+Run,Device,CPU

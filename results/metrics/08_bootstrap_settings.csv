@@ -1,0 +1,6 @@
+setting,value
+Re-draws per result,"1,000"
+Re-draw type,"stratified: real and fake clips re-drawn separately, same counts as the original test set"
+Confidence interval,95% percentile interval (2.5th–97.5th percentile of the re-drawn EERs)
+Significance,paired: both models on the same re-draws; significant if the 95% CI of the difference excludes 0
+Random seed,42 (results are identical on every run)

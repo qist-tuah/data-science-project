@@ -1,0 +1,4 @@
+split,speakers,clips,clips per speaker
+train,20,25380,1269.0
+dev,20,24844,1242.2
+eval,67,71237,1063.2388059701493

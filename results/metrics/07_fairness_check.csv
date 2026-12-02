@@ -1,0 +1,13 @@
+condition,label,mean speech length before cropping (s),shorter than 3 s (repeat-padded) %
+Clean (no phone channel),bonafide,11.653937339782715,0.0
+Clean (no phone channel),spoof,8.62992000579834,0.8288770053475937
+Narrowband 8 kHz (no codec),bonafide,10.718488693237305,0.1336898395721925
+Narrowband 8 kHz (no codec),spoof,8.580265045166016,0.8288770053475937
+G.711 µ-law (landline/VoIP),bonafide,10.7522611618042,0.1336898395721925
+G.711 µ-law (landline/VoIP),spoof,8.580402374267578,0.8288770053475937
+GSM-FR 13 kbps (2G mobile),bonafide,10.713606834411621,0.1336898395721925
+GSM-FR 13 kbps (2G mobile),spoof,8.57953929901123,0.8288770053475937
+AMR-NB 12.2 kbps (mobile),bonafide,10.653557777404785,0.16042780748663102
+AMR-NB 12.2 kbps (mobile),spoof,8.578977584838867,0.8288770053475937
+AMR-NB + noise (SNR 10 dB),bonafide,11.667543411254883,0.0
+AMR-NB + noise (SNR 10 dB),spoof,8.645852088928223,0.8021390374331552

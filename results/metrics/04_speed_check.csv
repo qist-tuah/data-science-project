@@ -1,0 +1,7 @@
+item,estimate
+Training speed,45.1 ms per clip
+Scoring speed,17.84 ms per clip
+One epoch (train + dev check),≈ 26.5 min
+Typical run (~10 epochs + eval),≈ 4.8 h
+Worst case (15 epochs + eval),≈ 7.0 h
+Recommendation,Too slow for this computer → use Google Colab / Kaggle with a GPU (see the note below).

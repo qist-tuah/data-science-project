@@ -1,0 +1,4 @@
+comparison,difference (points),95% CI of difference,significant?
+"CNN clean-trained vs Gradient Boosting + LFCC (selected baseline, nb 03)",-6.5922147290133495,"[-7.10, -6.10]",yes
+"CNN clean-trained vs Gradient Boosting + MFCC+LFCC (best baseline on eval, nb 03)",-4.4442605567952,"[-5.00, -3.92]",yes
+telephony-augmented vs clean-trained CNN (clean audio),1.6020877292644222,"[+1.06, +2.13]",yes

@@ -1,0 +1,9 @@
+split,channel,no noise,with noise,total,bonafide share %
+train,Narrowband 8 kHz (no codec),3121,3224,6345,10.03940110323089
+train,G.711 µ-law (landline/VoIP),3157,3188,6345,10.70133963750985
+train,GSM-FR 13 kbps (2G mobile),3220,3125,6345,9.91331757289204
+train,AMR-NB 12.2 kbps (mobile),3134,3211,6345,10.007880220646179
+dev,Narrowband 8 kHz (no codec),3119,3092,6211,9.917887618740943
+dev,G.711 µ-law (landline/VoIP),3086,3125,6211,10.223796490098213
+dev,GSM-FR 13 kbps (2G mobile),3096,3115,6211,11.318628240218967
+dev,AMR-NB 12.2 kbps (mobile),3159,3052,6211,9.563677346643052

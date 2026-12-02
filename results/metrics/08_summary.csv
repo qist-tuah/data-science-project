@@ -1,0 +1,9 @@
+RQ,result,EER %,95% CI,test data
+RQ1,"CNN clean-trained, full eval (unseen attacks)",20.546336058807952,20.13–20.96,"ASVspoof 2019 LA eval, 71,237 clips"
+RQ1,"Best baseline (Gradient Boosting + MFCC+LFCC), full eval",24.990596615603152,24.52–25.48,best classical baseline on eval (nb 03)
+RQ2,"CNN clean-trained, mean of 5 phone conditions",33.98346153846154,33.39–34.63,"English eval subset, 4,600 clips"
+RQ2,"CNN telephony-augmented, mean of 5 phone conditions",24.661923076923074,24.11–25.28,"English eval subset, 4,600 clips"
+RQ2,"CNN telephony-augmented, AMR-NB + noise",25.82884615384615,24.63–27.24,realistic noisy mobile call
+RQ3,"CNN clean-trained, Malay, mean of 6 conditions",47.98351158645277,47.54–48.45,"FLEURS + MMS-TTS, 7,480 clips"
+RQ3,"CNN telephony-augmented, Malay, mean of 6 conditions",46.980837789661315,46.53–47.43,"FLEURS + MMS-TTS, 7,480 clips"
+RQ3,"CNN telephony-augmented, Malay, real female only",38.860012363442,38.36–39.40,like-for-like (fake voice is female)

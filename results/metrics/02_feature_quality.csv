@@ -1,0 +1,7 @@
+split,feature set,clips,dimensions,NaN values,infinite values,constant columns,status,file size (MB)
+train,MFCC,25380,240,0,0,0,OK,37.81898
+train,LFCC,25380,120,0,0,0,OK,37.81898
+dev,MFCC,24844,240,0,0,0,OK,37.020876
+dev,LFCC,24844,120,0,0,0,OK,37.020876
+eval,MFCC,71237,240,0,0,0,OK,106.100053
+eval,LFCC,71237,120,0,0,0,OK,106.100053

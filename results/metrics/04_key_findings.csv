@@ -1,0 +1,8 @@
+aspect,finding,implication
+CNN result,dev EER 2.41% → eval EER 20.55% (+18.14 points); best epoch 14 of 15,Large drop on unseen attacks → generalisation remains the main challenge.
+vs selected baseline,eval EER 20.55% vs 27.14% (-6.59 points),CNN generalises better than the baseline.
+Per attack,CNN better on 12 of 13 eval attacks,Consistent improvement across attack types.
+Seen vs unseen attacks,A16/A19 (seen): 2.50% vs unseen: 16.43% mean EER,Unseen attacks are much harder.
+Hardest attack,A12 (TTS): 48.05% EER,Focus for error analysis.
+Deployment view,balanced accuracy 79.99% on eval with the dev threshold,Threshold may need calibration for real calls.
+Training cost,"15 epochs · 350 min on CPU · 310,225 parameters",Small enough to run inside the Streamlit app.

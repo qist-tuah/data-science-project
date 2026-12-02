@@ -1,0 +1,11 @@
+feature,feature set,Cohen's d,higher in,effect
+mfcc17_delta2_std,MFCC,-0.79149884,bonafide,medium
+mfcc18_delta2_std,MFCC,-0.7737812,bonafide,medium
+mfcc15_delta2_std,MFCC,-0.7488195,bonafide,medium
+mfcc03_delta_std,MFCC,0.7013362,spoof,medium
+lfcc18_delta2_std,LFCC,-0.69712603,bonafide,medium
+mfcc02_delta_std,MFCC,0.6687487,spoof,medium
+mfcc16_delta2_std,MFCC,-0.6194066,bonafide,medium
+mfcc03_static_std,MFCC,0.6180241,spoof,medium
+mfcc03_delta2_std,MFCC,0.6144631,spoof,medium
+lfcc16_delta2_std,LFCC,-0.60846525,bonafide,medium

@@ -1,0 +1,13 @@
+model,condition,EER %,AUC %
+"CNN, clean-trained (nb 04)",Clean (no phone channel),79.1711229946524,15.076560668020248
+"CNN, clean-trained (nb 04)",Narrowband 8 kHz (no codec),55.05347593582888,44.84910206182619
+"CNN, clean-trained (nb 04)",G.711 µ-law (landline/VoIP),48.783422459893046,51.531195487431724
+"CNN, clean-trained (nb 04)",GSM-FR 13 kbps (2G mobile),40.280748663101605,64.32225685607253
+"CNN, clean-trained (nb 04)",AMR-NB 12.2 kbps (mobile),43.56951871657754,59.78208198690269
+"CNN, clean-trained (nb 04)",AMR-NB + noise (SNR 10 dB),21.042780748663105,84.59300022877406
+"CNN, telephony-augmented (nb 06)",Clean (no phone channel),38.02139037433155,68.14758786353629
+"CNN, telephony-augmented (nb 06)",Narrowband 8 kHz (no codec),49.786096256684495,51.00056121135863
+"CNN, telephony-augmented (nb 06)",G.711 µ-law (landline/VoIP),50.334224598930476,50.10459263919471
+"CNN, telephony-augmented (nb 06)",GSM-FR 13 kbps (2G mobile),52.27272727272727,47.745349452372096
+"CNN, telephony-augmented (nb 06)",AMR-NB 12.2 kbps (mobile),45.29411764705882,56.681807458034264
+"CNN, telephony-augmented (nb 06)",AMR-NB + noise (SNR 10 dB),46.1764705882353,55.400483285195456

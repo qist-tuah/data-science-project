@@ -1,0 +1,9 @@
+aspect,finding,implication
+RQ1: precision of the main result,CNN eval EER 20.55% (95% CI 20.13–20.96),"The CI is narrow (71,237 clips), so the eval EER is a precise estimate."
+RQ1: CNN vs baseline,"CNN clean-trained vs Gradient Boosting + LFCC (selected baseline, nb 03): -6.59 points, 95% CI [-7.10, -6.10]",The CNN is significantly better than the baseline on unseen attacks.
+RQ1: cost of augmentation on clean audio,"telephony − clean-trained: +1.60 points, 95% CI [+1.06, +2.13]",Small but significant cost on clean audio.
+RQ2: effect of telephony augmentation,"significantly better on 5 of 5 phone conditions; mean -9.32 points, 95% CI [-10.11, -8.54]",Telephony augmentation significantly reduces the loss caused by phone calls; on clean audio of this subset the change (+1.39) is not significant.
+RQ3: Malay vs guessing,telephony CNN: better than guessing on 3 of 6 conditions (all real voices) and 6 of 6 (real female only),On Malay the detectors are at or near guessing level; only the like-for-like comparison shows a clear (but weak) signal.
+Length cue (ASVspoof),speech length alone: 43.3% dev EER; clean-trained CNN eval EER: padded-only 20.28% vs cropped-only 20.39% (all 20.55%),"Weak leftover cue; the CNN works inside both groups, so its results do not come from clip length."
+Malay threshold (web app),"telephony CNN, Malay test half: balanced accuracy 51.1% (English threshold) → 52.3% (Malay-calibrated, -2.601)","Re-calibrating on Malay data does not help — the scores themselves do not separate Malay real and fake, so no threshold can fix it."
+What the CIs do not cover,each CNN was trained once (one seed); CIs only cover the choice of test clips,Differences of 1–2 points between models should not be over-interpreted.

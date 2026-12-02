@@ -1,0 +1,5 @@
+model,type,hyper-parameters tried,notes
+Logistic Regression,linear,"C ∈ {0.01, 0.1, 1, 10}",balanced class weights
+Linear SVM,"linear, max-margin","C ∈ {0.001, 0.01, 0.1, 1}",balanced class weights
+GMM (2-class),"generative, one GMM per class","components ∈ {8, 16, 32}, diagonal covariance",score = log-likelihood(spoof) − log-likelihood(bonafide)
+Gradient Boosting,"non-linear, tree ensemble",lr 0.1 × 300 trees  /  lr 0.05 × 600 trees,balanced class weights

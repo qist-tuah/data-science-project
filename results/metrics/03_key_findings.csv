@@ -1,0 +1,10 @@
+aspect,finding,implication
+Selected model,"Gradient Boosting + LFCC (learning_rate=0.05, max_iter=600, max_leaf_nodes=31)","Chosen on dev only, so eval is an unbiased test."
+Dev → eval,dev EER 14.50% → eval EER 27.14% (+12.64 points),Large drop on unseen attacks → generalisation is the main challenge.
+Best on eval,Gradient Boosting + MFCC+LFCC: 24.99% EER,Differs from the dev choice → dev does not fully predict unseen-attack performance.
+Feature sets,MFCC: 31.98% · LFCC: 31.18% · MFCC+LFCC: 29.36% (mean eval EER),MFCC+LFCC features generalise best on average.
+Model types,Logistic Regression: 28.55% · Linear SVM: 28.60% · GMM (2-class): 39.41% · Gradient Boosting: 26.80% (mean eval EER),Gradient Boosting is the strongest baseline family.
+Seen vs unseen attacks,A16/A19 (seen): 16.73% vs unseen: 26.31% mean EER,Unseen attacks are much harder.
+Hardest attack,A12 (TTS): 53.97% EER,Worse than guessing (> 50%): the model treats this attack as more 'real' than real speech.
+Deployment view,balanced accuracy 72.51% on eval with the dev threshold,Threshold from dev may need calibration for real calls.
+Reference,"official ASVspoof 2019 LA baselines: LFCC-GMM 8.09%, CQCC-GMM 9.57% eval EER",Not directly comparable: official baselines use frame-level GMMs on untrimmed audio (silence cue still present); ours remove silence and use clip-level statistics.

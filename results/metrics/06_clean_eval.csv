@@ -1,0 +1,3 @@
+model,selected on,best epoch,eval EER %,eval AUC %,balanced accuracy %,F1 (spoof) %
+"CNN, clean-trained (nb 04)",dev clean,14,20.546336058807952,88.54405697997186,79.98873528523688,76.7998615491116
+"CNN, telephony-augmented (nb 06)",dev clean + phone,15,22.148423788072375,86.1838234588326,80.20367664199699,77.98105815678369

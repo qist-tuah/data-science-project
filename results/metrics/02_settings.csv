@@ -1,0 +1,11 @@
+stage,setting,value
+Audio,Sample rate,"16,000 Hz, mono"
+Preprocessing,Silence trimming,"leading/trailing, top_db = 30 dB (kept if < 0.5 s remains)"
+Preprocessing,Normalisation,peak → 0.95
+Preprocessing,Fixed length,"3 s = 48,000 samples (repeat-pad / crop)"
+STFT,Window / hop / FFT,400 / 160 / 512 samples (25 ms / 10 ms)
+Features,Log-mel spectrogram,"80 mel bands (frame-level, for CNNs)"
+Features,MFCC,40 coeffs + Δ + ΔΔ → mean & std = 240 values
+Features,LFCC,20 coeffs (20 linear filters) + Δ + ΔΔ → mean & std = 120 values
+Run,Parallel workers,15
+Run,Subset per split,all clips

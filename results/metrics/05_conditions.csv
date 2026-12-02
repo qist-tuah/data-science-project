@@ -1,0 +1,7 @@
+condition,simulates,band (Hz),sample rate,codec (FFmpeg),bit rate,noise
+Clean (no phone channel),Original ASVspoof audio (reference),—,16 kHz,—,—,—
+Narrowband 8 kHz (no codec),Phone bandwidth only: isolates the effect of losing everything above 3.4 kHz,300–3400,8 kHz,pcm_s16le,128k (16-bit PCM),—
+G.711 µ-law (landline/VoIP),"Landline / VoIP codec (64 kbps, 8-bit µ-law)",300–3400,8 kHz,pcm_mulaw,64k,—
+GSM-FR 13 kbps (2G mobile),Older 2G mobile codec (13 kbps),300–3400,8 kHz,libgsm,13k,—
+AMR-NB 12.2 kbps (mobile),Standard mobile-call codec (3G/4G voice fallback),300–3400,8 kHz,libopencore_amrnb,12.2k,—
+AMR-NB + noise (SNR 10 dB),"Mobile call with background noise (pink noise, SNR 10 dB) — closest to a real scam call",300–3400,8 kHz,libopencore_amrnb,12.2k,"pink, SNR 10 dB"

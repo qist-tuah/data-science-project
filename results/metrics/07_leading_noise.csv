@@ -1,0 +1,3 @@
+label,mean noise skipped (s),clips with > 0.5 s of noise before speech %,clips with > 1 s of noise before speech %
+real (FLEURS),0.4174492061138153,38.529411764705884,12.48663101604278
+fake (MMS-TTS),0.008815508335828781,0.0,0.0

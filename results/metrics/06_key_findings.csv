@@ -1,0 +1,8 @@
+aspect,finding,implication
+Realistic call (AMR-NB + noise),EER 47.39% → 25.83% (-21.56 points),Augmentation makes the CNN much more robust on a realistic call.
+All phone conditions,mean EER 33.98% → 24.66% (-9.32 points); better on 5 of 5 conditions,Answer to RQ2: telephony augmentation reduces the loss caused by phone-call conditions.
+Clean audio cost,full clean eval EER 20.55% → 22.15% (+1.60 points),Robustness costs some clean accuracy — report this trade-off.
+Fixed threshold (deployment),false alarms on real voices under phone conditions: 93–100% → 3–9%; mean balanced accuracy 51.3% → 76.9%,"False alarms stay low on every condition, but only 58–66% of fakes are caught — unseen attacks remain the main weakness."
+Per attack,EER lower for 49 of 65 attack × phone-condition pairs,Improvement is broad across attacks.
+Limitation,"the phone channels in training (G.711, GSM-FR, AMR-NB, noise) are the same types as in the test",Results show robustness to known phone channels; unseen codecs (e.g. Opus / VoIP apps) are future work.
+Training,15 epochs · 16 min on Colab GPU (06b) · best epoch 15 of 15,"Best epoch is the last one: more epochs might help a little, but 15 is kept to match notebook 04 (fair comparison). Same model size as notebook 04, so it can replace it in the Streamlit app."

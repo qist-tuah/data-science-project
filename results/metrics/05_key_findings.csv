@@ -1,0 +1,6 @@
+aspect,finding,implication
+CNN: clean → realistic call,EER 20.97% → 47.39% (AMR-NB + noise),Phone conditions seriously degrade detection.
+Where the loss comes from (CNN),bandwidth +6.5 · codec +3.7 · noise +16.2 EER points,The codec/noise adds more damage than the bandwidth loss alone.
+Worst condition per model,CNN (log-mel): AMR-NB + noise (SNR 10 dB) (47.4%) · Gradient Boosting + LFCC: AMR-NB + noise (SNR 10 dB) (47.8%) · Gradient Boosting + MFCC+LFCC: AMR-NB + noise (SNR 10 dB) (47.7%),"Test every model on the realistic condition, not only clean."
+Fixed threshold (CNN),real voices flagged as fake: 2.4% clean vs 93–100% under phone conditions,The clean-trained threshold is unusable on calls → needs telephony-aware training.
+Most robust model,CNN (log-mel) (mean phone EER 33.98%),Most robust without retraining; still compare after telephony-augmented training.

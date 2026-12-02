@@ -1,0 +1,10 @@
+stage,setting,value
+Model,Architecture,"same as notebook 04: 4 conv blocks (16, 32, 64, 128) → avg+max pool → FC 64 → 1"
+Model,Parameters,"310,225"
+Training,Hyper-parameters,"identical to notebook 04: AdamW lr 0.001, weight decay 0.0001, batch 64, max 15 epochs, patience 4, SpecAugment on"
+Augmentation,Phone channels,"Narrowband 8 kHz (no codec), G.711 µ-law (landline/VoIP), GSM-FR 13 kbps (2G mobile), AMR-NB 12.2 kbps (mobile) (equal shares)"
+Augmentation,Background noise,"pink noise on 50% of the copies, SNR 5–20 dB (random per clip)"
+Augmentation,Mixing,"each epoch, each training clip is used as its phone copy with probability 50%"
+Selection,Best epoch,lowest EER on dev clean + dev phone copies together; threshold = that EER threshold
+Output,Saved to,models/cnn_telephony/ (the notebook 04 model is not changed)
+Run,Device,CPU

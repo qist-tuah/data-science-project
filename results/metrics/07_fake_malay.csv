@@ -1,0 +1,9 @@
+item,value
+Model,facebook/mms-tts-zlm
+Output,"16,000 Hz, one voice (the same synthetic speaker for every clip)"
+Text given to the TTS,"normalised FLEURS transcription (lower case, no punctuation)"
+Fake clips generated,"3,740 of 3,740 sentences"
+Mean length,fake 9.4 s · real 12.3 s
+Sentences containing digits,"722 — the TTS skips digits, so these fakes miss the numbers"
+Sentences with other characters the TTS cannot read,588
+Final test set,"3,740 real + 3,740 fake = 7,480 clips"

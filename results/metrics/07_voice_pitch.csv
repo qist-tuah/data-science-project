@@ -1,0 +1,4 @@
+group,clips measured,median pitch (Hz),middle 50% of clips (Hz)
+fake (MMS-TTS),40,182.41281538596962,172–199
+real female,40,205.34280616382452,199–220
+real male,40,144.36541265740178,118–162

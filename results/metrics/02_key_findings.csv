@@ -1,0 +1,9 @@
+aspect,finding,implication
+Clips processed,"121,461 clips (train: 25,380, dev: 24,844, eval: 71,237); 0 failed",All splits ready for modelling.
+Silence removed,median leading silence removed: bonafide 0.96 s vs spoof 0.10 s,Silence shortcut removed from model input.
+Shortcut strength,leading-silence-only classifier: 36.2% dev EER,"Weak shortcut: silence alone beats guessing (50%), so trimming it out is still needed."
+Fixed length,75.2% repeat-padded · 24.8% cropped to 3 s,Equal-length inputs without adding silence.
+Feature sets,MFCC 240 dims · LFCC 120 dims · log-mel 80 × 301 (frame-level),MFCC/LFCC → classical baselines; log-mel → CNN.
+Feature quality,no NaN / infinite values,Safe to train on.
+Discriminative power,top feature: mfcc17_delta2_std (d = -0.79); 0 features with large effect (|d| ≥ 0.8),No single feature separates real from fake → the model must combine many features.
+PCA,2 components explain 30.1% (MFCC) and 19.0% (LFCC) of variance,Non-linear models may capture more structure.

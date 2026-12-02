@@ -1,0 +1,13 @@
+model,condition,female flagged %,male flagged %,"gap (female − male, points)"
+"CNN, clean-trained (nb 04)",Clean (no phone channel),88.03634528016153,99.94314951677089,-11.90680423660936
+"CNN, clean-trained (nb 04)",Narrowband 8 kHz (no codec),93.891973750631,99.1472427515634,-5.255269000932401
+"CNN, clean-trained (nb 04)",G.711 µ-law (landline/VoIP),98.23321554770318,99.09039226833428,-0.8571767206311023
+"CNN, clean-trained (nb 04)",GSM-FR 13 kbps (2G mobile),98.18273599192328,99.82944855031268,-1.646712558389396
+"CNN, clean-trained (nb 04)",AMR-NB 12.2 kbps (mobile),97.62746087834428,99.2609437180216,-1.6334828396773133
+"CNN, clean-trained (nb 04)",AMR-NB + noise (SNR 10 dB),100.0,100.0,0.0
+"CNN, telephony-augmented (nb 06)",Clean (no phone channel),2.675416456335184,20.523024445707787,-17.8476079893726
+"CNN, telephony-augmented (nb 06)",Narrowband 8 kHz (no codec),6.612821807168097,26.321773735076746,-19.70895192790865
+"CNN, telephony-augmented (nb 06)",G.711 µ-law (landline/VoIP),5.350832912670368,25.184764070494598,-19.83393115782423
+"CNN, telephony-augmented (nb 06)",GSM-FR 13 kbps (2G mobile),8.430085815244826,27.060830017055142,-18.630744201810316
+"CNN, telephony-augmented (nb 06)",AMR-NB 12.2 kbps (mobile),10.853104492680464,35.41785105173394,-24.564746559053475
+"CNN, telephony-augmented (nb 06)",AMR-NB + noise (SNR 10 dB),10.449268046441192,31.38146674246731,-20.93219869602612

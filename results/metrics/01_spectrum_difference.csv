@@ -1,0 +1,4 @@
+frequency region,mean |difference| (dB),note
+Inside telephone band (0.3–3.4 kHz),0.4630493,kept in phone calls
+Above telephone band (> 3.4 kHz),0.8383726,removed in phone calls
+Largest single difference,5.4947643,"at 8,000 Hz"

@@ -1,0 +1,6 @@
+cue used by the classifier,dev EER %,verdict
+Leading silence only,36.15304488939734,weak shortcut
+Trailing silence only,50.70754185585802,no shortcut
+Raw duration only,51.841739428237965,no shortcut
+All three combined,31.579803404345924,weak shortcut
+"After our preprocessing (trimmed, fixed 3 s)",50.0,removed by design

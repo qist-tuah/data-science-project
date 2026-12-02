@@ -1,0 +1,5 @@
+model,threshold,real voices flagged as fake %,fakes caught %,balanced accuracy %,threshold value
+CNN clean-trained (nb 04),English dev threshold,97.81449893390192,97.98329779673064,50.08439943141436,-0.37065571546554565
+CNN clean-trained (nb 04),Malay-calibrated threshold,54.76190476190476,46.17093105899076,45.70451314854299,6.876663
+CNN telephony-augmented (nb 06),English dev threshold,17.084221748400854,19.27860696517413,51.09719260838663,0.6037191152572632
+CNN telephony-augmented (nb 06),Malay-calibrated threshold,49.14712153518124,53.82018479033405,52.33653162757641,-2.600898

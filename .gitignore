@@ -1,0 +1,17 @@
+# data and models (large / private)
+data/
+models/
+*.wav
+*.flac
+*.m4a
+*.mp3
+*.npz
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+stage,setting,value
+Input,Log-mel spectrogram,"80 mel bands × 301 frames (3 s, preprocessing from notebook 02)"
+Input,Normalisation,per mel band: mean / std computed on the train split
+Model,Architecture,"4 conv blocks (16, 32, 64, 128) (2 × conv3×3 + BN + ReLU, max-pool) → avg+max pool → FC 64 → 1"
+Model,Parameters,"310,225"
+Training,Loss,"binary cross-entropy, spoof weight = n_bonafide / n_spoof (balances classes)"
+Training,Optimiser,"AdamW, lr 0.001, weight decay 0.0001, cosine schedule"
+Training,Batch / epochs,64 · max 15 epochs · early stopping patience 4
+Training,Augmentation,SpecAugment: 2 frequency masks (≤ 10 bands) + 2 time masks (≤ 30 frames)
+Selection,Best epoch,lowest dev EER; threshold = dev EER threshold (as in notebook 03)
+Run,Device,CPU

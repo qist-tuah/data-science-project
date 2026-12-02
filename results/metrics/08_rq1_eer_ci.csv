@@ -1,0 +1,5 @@
+model,eval EER %,95% CI,CI width (points)
+CNN clean-trained (nb 04),20.546336058807952,20.13–20.96,0.8320488254272149
+CNN telephony-augmented (nb 06),22.148423788072375,21.78–22.53,0.7531565065228705
+"Gradient Boosting + LFCC (selected baseline, nb 03)",27.138550787821302,26.65–27.64,0.9873361056099128
+"Gradient Boosting + MFCC+LFCC (best baseline on eval, nb 03)",24.990596615603152,24.52–25.48,0.9625535548834669
