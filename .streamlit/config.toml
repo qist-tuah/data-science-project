@@ -1,0 +1,17 @@
+# Streamlit settings for the deepfake voice detector app (app/streamlit_app.py).
+# Run the app from the project folder so these settings are used:  streamlit run app/streamlit_app.py
+
+[theme]
+# always light: a fixed custom theme, and the menu that lets viewers switch themes is hidden (toolbarMode below)
+base = "light"
+primaryColor = "#1F3A5F"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5F9"
+textColor = "#1B1F24"
+
+[client]
+# hide the top-right menu (settings with the theme switch, deploy button)
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
